@@ -1,6 +1,6 @@
 # Layout Meets Appearance: Two Complementary Regularities for Indoor Panoramic Segmentation
 
-Inference code and released weights for the paper accepted in *Knowledge-Based Systems*.
+Inference code and released weights.
 
 The model is a ConvNeXt-UNet with two light mechanisms. A **Distribution-Based Fusion
 Block (DBFB)** conditions the two deepest stages on a class-density map measured once from
@@ -84,16 +84,7 @@ python infer.py --image <pano> --dataset s2d3d --gt <decoded map>
 aggregated over the 373 validation panoramas of Fold 1 gives 56.97 mIoU, and the same
 procedure over the Structured3D test list gives 68.77 mIoU.
 
-## Citation
 
-```bibtex
-@article{layoutmeetsappearance2026,
-  title  = {Layout Meets Appearance: Two Complementary Regularities for Indoor Panoramic Segmentation},
-  author = {Li, Jianfeng and others},
-  journal = {Knowledge-Based Systems},
-  year   = {2026}
-}
-```
 
 ## License
 
