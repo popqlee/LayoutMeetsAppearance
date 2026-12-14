@@ -23,7 +23,8 @@ paper.
 The two checkpoints are about 390 MB each, so they are not stored in this repository.
 Download them from
 
-> **[Baidu Cloud link to be added]**
+> **struct3d.pth https://pan.baidu.com/s/1xxIgpEbiukrnhjbfu-Ox5g?pwd=ssbk**
+> **s2d3d_fold1.pth https://pan.baidu.com/s/1qlIb-SlD3gk4VLR9H26loQ?pwd=aea6**
 
 and place them next to `infer.py`:
 
